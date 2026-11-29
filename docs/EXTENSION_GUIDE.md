@@ -35,7 +35,7 @@ py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe -m pytest -q
 ```
 
-The existing dependency lock already includes all required packages. In the prepared local workspace, `& '..\.tools\python\python.exe'` can replace `.\.venv\Scripts\python.exe`. That runtime remains outside the repository. Fresh installation on another machine has not been executed here.
+The existing dependency lock already includes all required packages. In the prepared local workspace, `& '..\.tools\python\python.exe'` can replace `.\.venv\Scripts\python.exe`. That runtime remains outside the repository. Fresh-environment installation and provider acquisition were subsequently validated on 29 November 2026; see [technical validation](REPRODUCIBILITY_VALIDATION.md).
 
 ## Exact-cache replay
 
@@ -118,11 +118,11 @@ Null independence/conditional-coverage values have an explicit reason in `diagno
 
 The original isolated replay passed, all 60 tests passed, and the core produced 48,144 risk rows and 768 successful refits across two windows. Original Gaussian paths matched all 6,018 variances per window within tolerance. The 90 protected original files match their fingerprints. No core fit warnings/failures, variance floors or undefined FZ0 scores occurred. The separate 2026 run and both audits passed. Full evidence is in [verification.json](../results/extensions/tail_risk/verification.json).
 
-The explicit new-vintage launcher was also exercised locally against the refreshed validated extract, with new results kept private. The final delivery check found no broken links across 27 HTML documents, 1,406 local HTML links/assets and all checked Markdown links. The tutorial index in light mode, updated conclusion in dark mode, consolidated report and risk figures were visually inspected. See [delivery checks](../results/extensions/tail_risk/delivery_checks.json) and [the implementation hand-back](IMPLEMENTATION_HAND_BACK.md).
+The explicit new-vintage launcher was also exercised locally against the refreshed validated extract, with new results kept private. The final delivery check found no broken links across 27 HTML documents, 1,406 local HTML links/assets and all checked Markdown links. The tutorial index in light mode, updated conclusion in dark mode, consolidated report and risk figures were visually inspected. See [delivery checks](../results/extensions/tail_risk/delivery_checks.json) and [the historical extension release record](IMPLEMENTATION_HAND_BACK.md).
 
 Independent threshold checks use arch standardized quantiles/partial moments and separate SciPy tail integration for nu>150, avoiding an arch Gamma-ratio overflow in that numerical corner. Empirical integration and return-sign scores are checked separately. Summary backtests are rebuilt with the implementation; hand-likelihood tests supply independent arithmetic checks. Tests and tutorial examples may use synthetic numbers; empirical tables do not.
 
-Two ETFs, historical design choices, noisy squared-return variance proxies, estimated distributions, sparse tails, provider revisions and block-bootstrap assumptions limit generalization. Large diagnostic p-values do not certify a model. Original numerical replication remains partial. No trading profits, causal development effect, untouched holdout, formal ES coverage pass or independent applicant authorship is established. Record the owner's personal review and contributions and retain the coding-assistance disclosure.
+Two ETFs, historical design choices, noisy squared-return variance proxies, estimated distributions, sparse tails, provider revisions and block-bootstrap assumptions limit generalization. Large diagnostic p-values do not certify a model. Original numerical replication remains partial. No trading profits, causal development effect, untouched holdout or formal ES coverage pass is established. Development attribution and documented individual contributions are recorded in [research contributions](CONTRIBUTIONS.md).
 
 ## Method sources
 

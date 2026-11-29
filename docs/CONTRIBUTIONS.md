@@ -1,31 +1,19 @@
-# Contributions and attribution
+# Research contributions and attribution
 
-The user supplied the research direction, initial brief, linked paper and request for replication plus extensions. ARCH/GARCH, GJR, EWMA, quasi-likelihood, sandwich covariance, QLIKE, BIC, residual tests and block bootstrap are established methods credited to their literature. No new model or statistical theory is claimed.
+## Research scope
 
-`arch` supplies production estimation. NumPy, pandas, SciPy and statsmodels supply numerical operations and diagnostics; Matplotlib renders figures; yfinance retrieves Yahoo observations; PyYAML reads configuration; pytest executes tests. The project controls causal fitting/state updates, independently checks likelihood/score/covariance arithmetic, retains numerical discrepancies, computes paired uncertainty and generates auditable reports.
+The project examines cross-market volatility dynamics and downside-risk forecasting through replication, financial econometrics and empirical evaluation. The research owner supplied the research direction, initial brief, reference paper and requested replication and extensions.
 
-A coding agent prepared code, literature materials, tests, execution and documentation with the user's authorization. Predecessor work is preserved in a verified private archive. Conclusions derive from executed observations and are qualified in the report; synthetic inputs are confined to tests.
+The project applies established ARCH/GARCH, GJR, EWMA, quasi-likelihood, sandwich covariance, QLIKE, BIC, residual diagnostics and block-bootstrap methods. No new statistical theory is claimed. The literature and method sources are documented in the [literature review](LITERATURE_REVIEW.md) and [extension protocol](EXTENSION_PROTOCOL.md).
 
-No independently completed applicant review, code, reading or reproduction is asserted automatically. Before using this project in applications, record dated personal contributions: papers read, calculations checked, pipeline reruns, thoughtful modifications and interpretations personally written. Explain the numerical differences and why fitted asymmetry need not improve forecasts.
+## Documented personal contributions
 
-Do not claim independently written code or exact paper replication without evidence. Preserve the assistance disclosure and distinguish project-specific implementation from independent applicant authorship.
+On 29 November 2026, the research owner personally executed the baseline and tail-risk pipelines, verified numerical outputs and protected-file integrity, investigated cross-environment differences, validated fresh-data execution, managed Git version control and repository upload, and repeated execution in a clean environment. The resulting evidence is recorded in [technical validation](REPRODUCIBILITY_VALIDATION.md).
 
-## Student-t and downside-risk extension, 22 November 2026
+The owner reports undertaking the project with AI assistance. AI-assisted tools supported code development, implementation, debugging, testing, execution and documentation. The recorded evidence distinguishes these activities from independently verified individual code authorship, mathematical derivations or literature reading; no such claims are inferred solely from successful execution.
 
-At the user's request, a coding agent implemented and executed a separate package for standardized Student-t GARCH/GJR, analytical and historical-simulation VaR/ES, coverage/independence diagnostics, quantile and joint FZ0 scores, paired inference, a separate real-provider 2026 check, and report/tutorial updates. All are established methods; this is an implementation and empirical-evaluation contribution, not new statistical theory. No formal ES coverage test is claimed. The primary comparison remained inconclusive, and the original study was preserved.
+## Technical attribution
 
-The combined suite passed 60 tests. Real-data execution, fingerprints, independent formula checks and limitations are documented in [the extension guide](EXTENSION_GUIDE.md) and [verification evidence](../results/extensions/tail_risk/verification.json). Applicant review, independent code authorship and new personal research work are not inferred from that execution. Keep a dated personal record of any subsequent reading, derivations, reruns and modifications.
+`arch` supplies production estimation; NumPy, pandas, SciPy and statsmodels support numerical operations and diagnostics; Matplotlib renders figures; yfinance retrieves Yahoo observations; PyYAML reads configuration; pytest executes tests. The framework controls chronological estimation, checks likelihood, score and covariance arithmetic, retains numerical discrepancies and computes paired uncertainty.
 
-## Research owner validation and publication — 29 November 2026
-
-The research owner personally executed the research
-pipelines, verified model outputs, investigated numerical
-reproducibility differences, validated fresh-data execution,
-managed version control and verified clean-environment
-reproducibility.
-
-All 60 automated tests and research execution audits passed.
-
-The validation evidence is documented in
-REPRODUCIBILITY_VALIDATION.md.
-
+The [extension contribution record](EXTENSION_CONTRIBUTIONS.md) documents the Student-t and downside-risk scope. Conclusions derive from actual observed data; synthetic inputs are confined to tests. Original research artifacts and their recorded fingerprints are preserved.

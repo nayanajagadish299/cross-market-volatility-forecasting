@@ -1,12 +1,12 @@
-# PROJECT B — IMPLEMENTATION HAND-BACK
+# Historical extension release and verification — 22 November 2026
 
 Date/time and timezone: 2026-11-22T20:13:28.416868+05:30 (Asia/Calcutta).
 
-Working folder: `Cross-Market Volatility Forecasting/`, within the supplied local stocks workspace. The folder itself is the modified deliverable; nothing has been pushed.
+This dated record describes the extension release before repository publication. Subsequent validation and GitHub upload on 29 November 2026 are documented in [technical validation](REPRODUCIBILITY_VALIDATION.md).
 
 ## Original baseline integrity
 
-Baseline source SHA-256 before and after: `ac744c60363fdbd49aa26bba4c542708f29b6564793264c8fe828b0b81cdaf46`. The original source package, config, four original/report-v2 files, data, freeze and historical saved results remain unchanged: **90 protected files verified** by [baseline_manifest.json](../results/extensions/tail_risk/baseline_manifest.json). Original config file SHA-256: `aeba17109c8cb706fd5bb2c8a6a3758692e6a5bd8105e1b978aca1b9e7eeb3d1`; current `aeba17109c8cb706fd5bb2c8a6a3758692e6a5bd8105e1b978aca1b9e7eeb3d1`. The handoff's copied configuration fingerprint is not substituted for the actual file/manifest.
+Baseline source SHA-256 before and after: `ac744c60363fdbd49aa26bba4c542708f29b6564793264c8fe828b0b81cdaf46`. The original source package, config, four original/report-v2 files, data, freeze and historical saved results remain unchanged: **90 protected files verified** by [baseline_manifest.json](../results/extensions/tail_risk/baseline_manifest.json). Original config file SHA-256: `aeba17109c8cb706fd5bb2c8a6a3758692e6a5bd8105e1b978aca1b9e7eeb3d1`; current `aeba17109c8cb706fd5bb2c8a6a3758692e6a5bd8105e1b978aca1b9e7eeb3d1`. The recorded manifest uses the actual configuration fingerprint.
 
 Original baseline tests: 41 passed. Isolated original real-cache replay: all stages and saved-artifact audit passed. Final combined suite: 60 passed, no errors/failures/skips. Read [test XML](../results/extensions/tail_risk/tests.xml), [verification](../results/extensions/tail_risk/verification.json), [command/exit ledger](../results/extensions/tail_risk/execution_summary.json) and [delivery checks](../results/extensions/tail_risk/delivery_checks.json). The ledger records the actual prepared-runtime commands with portable `python` spelling; it does not assert an independently installed machine was tested.
 
@@ -50,8 +50,8 @@ Current conclusion: [report version 3](../report/research_report_v3.html), [Mark
 
 ## Remaining limits and publication
 
-No remaining core implementation phase is proposed as completed work. The empirical primary finding is inconclusive. Provider availability, a fresh-machine installation and independent applicant review remain unverified; a new-vintage run was exercised locally, with its outputs kept separate. The delivered original-byte cache is required for exact replay. A public clone can download real new data using the documented launchers, with possible revised results. The archive backup was ZIP-integrity checked.
+No remaining core implementation phase is proposed as completed work. The empirical primary finding is inconclusive. At this release date, fresh-environment installation had not been verified; a new-vintage run was exercised with its outputs kept separate. Subsequent fresh installation and provider acquisition passed on 29 November 2026. The delivered original-byte cache is required for exact replay. A public clone can download real new data using the documented launchers, with possible revised results. The archive backup was ZIP-integrity checked.
 
-`.gitignore` excludes tutorials and their authoring, `.study-runs/`, private archives/caches, runtime and observation-level forecasts/losses/risks. The reviewed public inventory uses relative paths and excludes those materials. Git itself was unavailable, so no real git staging/ignore-engine check, commit, remote setup, push, deployment or sharing change was performed. Review the actual staging list when publishing. Data come from public author/provider interfaces; raw third-party observations are not included in the public inventory, and no redistribution-license assurance is inferred.
+`.gitignore` excludes tutorials and their authoring, `.study-runs/`, private archives/caches, runtime and observation-level forecasts/losses/risks. The reviewed public inventory uses relative paths and excludes those materials. At this release date, Git publication had not occurred. The repository was subsequently staged, committed and uploaded on 29 November 2026; publication permissions remain a separate consideration. Data come from public author/provider interfaces; raw third-party observations are not included in the public inventory, and no redistribution-license assurance is inferred.
 
-Owner-reviewed personal contribution: **not established by this session**. The owner supplied direction/specification and authorized this work. Coding-agent assistance performed implementation, execution and writing. Do not claim independent applicant authorship or papers read without a dated personal record. See [EXTENSION_CONTRIBUTIONS.md](EXTENSION_CONTRIBUTIONS.md).
+See [research contributions](CONTRIBUTIONS.md) and [extension contributions](EXTENSION_CONTRIBUTIONS.md) for development attribution and subsequent documented personal validation.

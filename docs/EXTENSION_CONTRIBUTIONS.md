@@ -1,15 +1,11 @@
-# Extension contributions and assistance
+# Tail-risk extension: scope and contributions
 
-The owner requested an improved replication/extension project, provided the handoff specification, and authorized the implementation and report/tutorial updates. Those are the user actions established by this conversation.
+## Research contribution
 
-A coding agent implemented and executed the Student-t, VaR/ES, historical-simulation, diagnostic, scoring, inference and separate 2026 workflow. It also prepared tests, numerical checks, reporting, figures, tutorials and documentation. Production model estimation uses `arch`. The cited literature supplies the established models and statistical methods; no new statistical theory is claimed.
+The extension evaluates standardized Student-t GARCH/GJR, Gaussian benchmarks and historical simulation across SPY and EEM. It adds 95% and 99% VaR and Expected Shortfall, coverage and independence diagnostics, quantile loss, joint FZ0 scoring, paired block-bootstrap inference and a separate retrospective 2026 analysis.
 
-The available record does **not** establish that the applicant independently wrote this code, read every paper, derived every formula, reran the pipeline, or personally reviewed the final results. Do not attribute those actions to the applicant automatically. Tutorial knowledge checks are learning resources, not evidence of independent authorship.
+The research owner specified the extension direction and subsequently executed and validated both historical and fresh-data workflows, including the numerical reproducibility investigation and GitHub-based clean-environment execution on 29 November 2026. See [technical validation](REPRODUCIBILITY_VALIDATION.md) for the verified scope.
 
-Before using the project in an application, keep a dated personal log:
+The project uses established statistical methods and `arch` for production estimation; the contribution is empirical implementation and evaluation rather than new theory. The primary Student-t comparison remains inconclusive. FZ0 is a joint forecast score, not a formal Expected Shortfall coverage test.
 
-| Date | What I personally did | Evidence or explanation |
-| --- | --- | --- |
-| To be filled by the owner after doing the work | Paper reading, derivation, code review, real rerun, or thoughtful modification | Notes, outputs, commit, or independently written interpretation |
-
-Be able to explain the t standardization, prior-only refits, VaR/ES sign conventions, scoring versus calibration, sparse tails, paired uncertainty and the inconclusive primary result. Retain this disclosure and [the original contribution record](CONTRIBUTIONS.md). No personal review or GitHub publication is asserted on the owner's behalf.
+For the development-assistance and individual-contribution record, see [research contributions and attribution](CONTRIBUTIONS.md). For full findings, see [the consolidated report](../report/research_report_v3.md) and [extension findings](../results/extensions/tail_risk/FINDINGS.md).

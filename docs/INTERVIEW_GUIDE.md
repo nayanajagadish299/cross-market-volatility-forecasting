@@ -1,6 +1,6 @@
-# Explain the project independently
+# Research methods and technical discussion
 
-Current project note, 22 November 2026: this historical guide is supplemented by the Student-t and VaR/ES extension. Read [the current report](../report/research_report_v3.html) and [extension guide](EXTENSION_GUIDE.md). Its primary equal-weight GJR-t minus GJR-N 95% quantile-loss effect is +0.000173761, 95% interval [-0.000404554, 0.000754752], p=.5670: improvement is not established. Be able to explain unit-variance t scaling, prior-only nu estimation, VaR versus ES, quantile loss versus coverage, why FZ0 is not a formal ES backtest, and why the separate 224-date 2026 check is historical/exploratory. Keep the original inconclusive contrast and partial-replication finding in the story. Retain the coding-assistance disclosure and document actual personal work.
+Current project note, 22 November 2026: this historical guide is supplemented by the Student-t and VaR/ES extension. Read [the current report](../report/research_report_v3.html) and [extension guide](EXTENSION_GUIDE.md). Its primary equal-weight GJR-t minus GJR-N 95% quantile-loss effect is +0.000173761, 95% interval [-0.000404554, 0.000754752], p=.5670: improvement is not established. Be able to explain unit-variance t scaling, prior-only nu estimation, VaR versus ES, quantile loss versus coverage, why FZ0 is not a formal ES backtest, and why the separate 224-date 2026 check is historical/exploratory. Keep the original inconclusive contrast and partial-replication finding in the story. See [research contributions](CONTRIBUTIONS.md) for attribution and the documented individual validation work.
 
 ## The central story
 

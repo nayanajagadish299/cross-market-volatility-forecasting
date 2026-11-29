@@ -10,7 +10,7 @@ The final full suite passed 60 tests with zero failures/errors/skips (17.12 seco
 
 The separate real-provider download and check completed in `.study-runs/tail-risk-2026-20261122`, covering 224 matched 2026 sessions through 20 November. Its own freeze, provider metadata, small prior-vintage revisions, forecast evidence and both audits were retained; public aggregates live under `results/extensions/tail_risk_2026/`. No 2026 comparison is primary or prospective.
 
-Generated consolidated report version 3, three extension figures, aggregate tables/findings and new tutorial chapters 21–25. Original reports/source/results were preserved. See [extension evidence](../results/extensions/tail_risk/verification.json) and [run guide](EXTENSION_GUIDE.md). No publication or fresh-machine installation was performed.
+Generated consolidated report version 3, three extension figures, aggregate tables/findings and new tutorial chapters 21–25. Original reports/source/results were preserved. See [extension evidence](../results/extensions/tail_risk/verification.json) and [run guide](EXTENSION_GUIDE.md). At that date, publication and fresh-environment installation had not occurred. Both repository upload and fresh-environment execution were subsequently performed on 29 November 2026; see [technical validation](REPRODUCIBILITY_VALIDATION.md).
 
 This record concerns the final Engle-Patton/GJR project. Earlier historical/EWMA/GARCH studies and their larger-history follow-up are preserved in `archive/previous-project.zip`. They are not presented as independent evidence for the redesigned historical question.
 

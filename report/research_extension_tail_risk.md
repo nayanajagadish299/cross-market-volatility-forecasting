@@ -1,6 +1,6 @@
 # Student-t and tail-risk extension: numerical brief
 
-Executed 22 November 2026. The complete report is [research_report_v3.html](research_report_v3.html), with a [Markdown copy](research_report_v3.md). This brief supplies the separately named extension handoff report; original reports remain unchanged.
+Executed 22 November 2026. The complete report is [research_report_v3.html](research_report_v3.html), with a [Markdown copy](research_report_v3.md). This brief summarizes the extension research; original reports remain unchanged.
 
 Primary expanding GJR-t minus GJR-N 95% VaR quantile loss, equal-weight SPY/EEM on 1,003 paired 2022–2025 targets: **+0.000173761; 95% basic CI [-0.000404554, 0.000754752]; p = 0.5670**. The analysis does not establish a difference in average loss between Student-t and Normal GJR. Rolling sensitivity: -0.000622924; 95% basic CI [-0.001491167, 0.000448835]; p = 0.2168. Negative favors t; a zero-containing interval does not establish equivalence. Original numerical replication remains partial and the original cross-market contrast remains inconclusive.
 
@@ -15,4 +15,4 @@ Primary expanding GJR-t minus GJR-N 95% VaR quantile loss, equal-weight SPY/EEM 
 
 The separate 2026 real-provider check passed, covering 224 matched sessions through 2026-11-20. It is retrospective and all its comparisons are exploratory. Full model/market scores, exception counts, likelihood diagnostics, joint FZ0, descriptive tail severity and separately dated 2026 results are in the consolidated report and [results/extensions/](../results/extensions/). FZ0 and descriptive tail severity are not formal ES coverage tests.
 
-Verification: 60 tests passed, original full replay and both core audits passed, 48,144 core risk rows, 768 successful refits, and 90 protected original files unchanged. See [verification](../results/extensions/tail_risk/verification.json), [reproduction guide](../docs/EXTENSION_GUIDE.md) and [implementation hand-back](../docs/IMPLEMENTATION_HAND_BACK.md). Coding-agent assistance contributed implementation and writing; actual personal contributions must be recorded separately.
+Verification: 60 tests passed, original full replay and both core audits passed, 48,144 core risk rows, 768 successful refits, and 90 protected original files unchanged. See [verification](../results/extensions/tail_risk/verification.json), [reproduction guide](../docs/EXTENSION_GUIDE.md) and [historical extension release](../docs/IMPLEMENTATION_HAND_BACK.md). See [research contributions](../docs/CONTRIBUTIONS.md) for development attribution and individual validation evidence.
