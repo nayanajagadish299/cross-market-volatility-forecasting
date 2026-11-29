@@ -15,3 +15,17 @@ Do not claim independently written code or exact paper replication without evide
 At the user's request, a coding agent implemented and executed a separate package for standardized Student-t GARCH/GJR, analytical and historical-simulation VaR/ES, coverage/independence diagnostics, quantile and joint FZ0 scores, paired inference, a separate real-provider 2026 check, and report/tutorial updates. All are established methods; this is an implementation and empirical-evaluation contribution, not new statistical theory. No formal ES coverage test is claimed. The primary comparison remained inconclusive, and the original study was preserved.
 
 The combined suite passed 60 tests. Real-data execution, fingerprints, independent formula checks and limitations are documented in [the extension guide](EXTENSION_GUIDE.md) and [verification evidence](../results/extensions/tail_risk/verification.json). Applicant review, independent code authorship and new personal research work are not inferred from that execution. Keep a dated personal record of any subsequent reading, derivations, reruns and modifications.
+
+## Research owner validation and publication — 29 November 2026
+
+The research owner personally executed the research
+pipelines, verified model outputs, investigated numerical
+reproducibility differences, validated fresh-data execution,
+managed version control and verified clean-environment
+reproducibility.
+
+All 60 automated tests and research execution audits passed.
+
+The validation evidence is documented in
+REPRODUCIBILITY_VALIDATION.md.
+
