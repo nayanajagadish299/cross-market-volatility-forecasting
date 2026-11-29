@@ -1,0 +1,31 @@
+{
+  "status": "passed",
+  "stage": "test",
+  "specification": "rolling",
+  "n_dates": 1003,
+  "n_forecasts": 6018,
+  "completed_at_utc": "2026-11-19T15:23:32.972761+00:00",
+  "fingerprint": {
+    "code_sha256": "ac744c60363fdbd49aa26bba4c542708f29b6564793264c8fe828b0b81cdaf46",
+    "config_sha256": "c8f238a813eae82bda1270017dec5ecbff5c952b42bc9bab0608d7cf11dabe15",
+    "data_files": {
+      "data/raw/dowjones.txt": "6432f45faa73c90da05487e13f377c94d46832ed13497839c27ef972022fd4c5",
+      "data/raw/author_provenance.json": "6d27dee075ecfa82124a05430f8b831f43fddf2ed2b68efb4449307d68b92b0e",
+      "data/raw/provenance.json": "827479024bcdb69d3f3ab5d38cfe337ae423dfb999bfdde2f40360e1d0c8118d",
+      "data/raw/SPY.csv": "437cdb735e2b9294f087d7f42769062257a62492781212b976ac1bc57d0e59c2",
+      "data/raw/EEM.csv": "6d753281ae4fa48ea108d5d323e1356887de458e44bbb7fbdbbcfd29219304d8",
+      "data/processed/prices.csv": "f9bd5762c3e1bcf3294aab55201e9ebd680760a77b4c774f0321d77a5958297c",
+      "data/processed/returns.csv": "2b0d73684ffda3fa0c47fac574580379bf688500db05bfbf13f43844a99c28ad",
+      "data/processed/author_returns.csv": "4ae3741dadfe969cd5ea7d773ca38751bae784f9f65dd8c6e38d588d0eaa947e"
+    },
+    "reference_sha256": "b4b55d96048e34d8fd4886ca3dc2bd60028d6f4cbebaaac290feb1ded0b38a3d"
+  },
+  "artifacts": {
+    "daily_losses.csv": "2e8ae54533100e2cbe96e67feb9be2c1e8805f95bea961452fef6a4eb269ec1d",
+    "fit_diagnostics.json": "0a7ce167e5b63ccd33083d991159b89d1da79d045ca8373358a3fc803efb461d",
+    "forecasts.csv": "35247a8acc6868a940552b29d092715c2f66bdd485c7d6c9c312c8b834ba4fec",
+    "inference.csv": "439e712c074a5b608f76c30dc8b0e195115b73134fc4784ee2d208750a066bd8",
+    "paired_differences.csv": "1add3254de8d58c24d91cfeafdd85d9681db474a6e6998b1b1e6d44642ef6300",
+    "performance.csv": "36e23da07fed53265ee4f33639c8ae48360279a4c83614be3f2eebe72f2bae3b"
+  }
+}

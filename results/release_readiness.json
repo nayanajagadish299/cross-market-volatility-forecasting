@@ -1,0 +1,41 @@
+{
+  "status": "passed",
+  "checked_at_utc": "2026-11-20T14:12:44.168041+00:00",
+  "research_source_sha256": "ac744c60363fdbd49aa26bba4c542708f29b6564793264c8fe828b0b81cdaf46",
+  "original_study_and_report_fingerprints": "unchanged",
+  "release_tests": {
+    "passed": 41,
+    "failed": 0,
+    "skipped": 0,
+    "evidence": "results/release_tests.xml",
+    "guards": "fresh runs exclude published freezes; existing outputs are preserved; in-repository outputs stay under ignored .study-runs; cache/provenance bytes are retained"
+  },
+  "isolated_run": {
+    "status": "passed",
+    "mode": "original real private raw cache copied to a fresh study directory",
+    "stages": [
+      "prepare",
+      "replicate",
+      "validate",
+      "freeze",
+      "evaluate",
+      "report",
+      "audit"
+    ],
+    "artifact_audit": "passed",
+    "forecast_rows": 12036,
+    "refits": 384,
+    "published_performance_and_inference": "matched within numerical tolerance",
+    "fresh_install_on_another_machine": "not verified",
+    "fresh_provider_download_in_this_release_check": "not attempted"
+  },
+  "public_file_review": {
+    "candidate_files": 92,
+    "checked_local_links": 46,
+    "tutorial_excluded": true,
+    "private_data_excluded": true,
+    "source_builder_excluded": true,
+    "method": "static scope review of the configured exclusions; Git is not available for index inspection"
+  },
+  "publication": "not staged or pushed"
+}

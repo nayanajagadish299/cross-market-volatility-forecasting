@@ -1,0 +1,16 @@
+{
+  "study": "Student-t innovations and one-day downside-risk extension",
+  "design_status": "Retrospective exploratory extension; historical outcomes already inspected",
+  "start": "2022-01-01", "end": "2025-12-31",
+  "models": ["EWMA-N", "GARCH-N", "GJR-N", "GARCH-t", "GJR-t", "HS250"],
+  "windows": {"expanding": null, "rolling": 1260},
+  "refit_every": 21, "minimum_training": 500, "ewma_initialization": 60, "ewma_decay": 0.94,
+  "historical_window": 250, "floor": 1e-10,
+  "tail_probabilities": [0.05, 0.01],
+  "primary": "Expanding-window equal-weight mean of SPY and EEM GJR-t minus GJR-N 95% VaR quantile losses",
+  "bootstrap": {"block_lengths": [20, 10, 40], "primary_block": 20, "replications": 9999, "confidence": 0.95, "seed": 20261122},
+  "secondary": "Within-market quantile losses, 99% quantiles, QLIKE, variance RMSE, joint FZ0 scores, rolling sensitivity; all exploratory",
+  "failure_policy": "Record the failed fit and stop the stage; no silent fallback, missing-date deletion or favorable-run selection",
+  "as_of_date": "2026-11-22",
+  "optional_2026": "Separate provider vintage only; descriptive out-of-period retrospective test if data acquisition and validation succeed"
+}

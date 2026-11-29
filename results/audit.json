@@ -1,0 +1,37 @@
+{
+  "status": "passed",
+  "checked_at_utc": "2026-11-19T15:23:44.443175+00:00",
+  "specifications": {
+    "expanding": {
+      "dates_per_etf": 1003,
+      "forecast_rows": 6018,
+      "successful_refits": 192,
+      "refits_with_warnings": 0,
+      "floor_activations": 0
+    },
+    "rolling": {
+      "dates_per_etf": 1003,
+      "forecast_rows": 6018,
+      "successful_refits": 192,
+      "refits_with_warnings": 0,
+      "floor_activations": 0
+    }
+  },
+  "figures": 9,
+  "report_words": 2698,
+  "checks": [
+    "frozen source/config/data/reference",
+    "file fingerprints",
+    "complete dates",
+    "actual targets",
+    "prior information dates",
+    "variance positivity",
+    "between-fit sign/state recursion",
+    "rolling/expanding training lengths",
+    "QLIKE/RMSE recalculation",
+    "paired differences",
+    "point estimates",
+    "unchanged EWMA robustness path",
+    "report completeness"
+  ]
+}

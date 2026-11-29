@@ -1,0 +1,20 @@
+{
+  "status": "ready",
+  "verified_at_utc": "2026-11-19T15:30:23.103983+00:00",
+  "research_status": "Completed bounded audit with partial exact numerical replication; retrospective exploratory extension",
+  "tests": 37,
+  "test_failures": 0,
+  "pipeline_status": "passed",
+  "audit_status": "passed",
+  "test_forecast_rows": 12036,
+  "test_successful_refits": 384,
+  "source_sha256": "ac744c60363fdbd49aa26bba4c542708f29b6564793264c8fe828b0b81cdaf46",
+  "run_manifest": "results/runs/20261119T152211577865Z_all.json",
+  "evidence_sha256": {
+    "results/tests.xml": "0bf026f98b0af5f68e0aa3f7a62e0c0b04f46ac8406ea53ab94d8a976a4dd824",
+    "results/audit.json": "290df6db7482cc2f2b9a127958270dfd3b02a7e9f55053ed30db67372b63d522",
+    "results/status.json": "a8a57ddbdeb925e2438badabffd7bbda3a475beac33a614d2d290faf0bef2d9c",
+    "report/research_report.md": "75c964e7b20214a73118299a76a3d25e22c204789d0ddfe75d0f447d45de40c5",
+    "report/research_report.html": "135f42badd43d5b7a68e436902fb4be952fa2daa5a4d63512f5e82198a1cae39"
+  }
+}

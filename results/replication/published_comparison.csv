@@ -1,0 +1,23 @@
+table,section,key,published_value,decimals,printed_page,source,reproduced,absolute_difference,matches_printed_precision
+1,moments,mean,0.055,4,241,Engle and Patton 2001 published paper,0.05503728861369084,3.7288613690837635e-05,True
+1,moments,variance_ddof1,0.8254,4,241,Paper variance convention must be reconciled; ddof1 is the current check,0.8253351336665065,6.486633349356286e-05,False
+1,moments,skewness_biased,-0.5266,4,241,Engle and Patton 2001 published paper,-0.5266242064277412,2.420642774125792e-05,True
+1,moments,pearson_kurtosis_biased,9.0474,4,241,Engle and Patton 2001 published paper,9.04737896574851,2.1034251489027156e-05,True
+2,GARCH.parameters,mu,0.0603,4,242,Engle and Patton 2001 published paper,0.05953698939545398,0.0007630106045460189,False
+2,GARCH.parameters,omega,0.0082,4,242,Engle and Patton 2001 published paper,0.00721237123043315,0.0009876287695668503,False
+2,GARCH.parameters,alpha[1],0.0399,4,242,Engle and Patton 2001 published paper,0.03724582376230097,0.0026541762376990283,False
+2,GARCH.parameters,beta[1],0.9505,4,242,Engle and Patton 2001 published paper,0.9544163898816339,0.003916389881633897,False
+2,GARCH.robust_standard_errors,mu,0.0143,4,242,Engle and Patton 2001 published paper,0.014842334145215151,0.0005423341452151509,False
+2,GARCH.robust_standard_errors,omega,0.0025,4,242,Engle and Patton 2001 published paper,0.004693986255756128,0.002193986255756128,False
+2,GARCH.robust_standard_errors,alpha[1],0.0104,4,242,Engle and Patton 2001 published paper,0.014841922571471542,0.004441922571471543,False
+2,GARCH.robust_standard_errors,beta[1],0.0105,4,242,Engle and Patton 2001 published paper,0.019205353010519993,0.008705353010519992,False
+4,GJR_variance_form.parameters,mu,0.0509,4,243,Engle and Patton 2001 published paper,0.05090968915585127,9.689155851269615e-06,True
+4,GJR_variance_form.parameters,omega,0.0184,4,243,Engle and Patton 2001 published paper,0.016826987041176505,0.001573012958823495,False
+4,GJR_variance_form.parameters,alpha[1],0.0151,4,243,Engle and Patton 2001 published paper,0.014810566374432451,0.00028943362556754955,False
+4,GJR_variance_form.parameters,gamma[1],0.0654,4,243,Engle and Patton 2001 published paper,0.06127570239484621,0.004124297605153787,False
+4,GJR_variance_form.parameters,beta[1],0.9282,4,243,Engle and Patton 2001 published paper,0.9325817147159935,0.004381714715993468,False
+4,GJR_variance_form.robust_standard_errors,mu,0.0151,4,243,Engle and Patton 2001 published paper,0.01384325623794733,0.0012567437620526704,False
+4,GJR_variance_form.robust_standard_errors,omega,0.0024,4,243,Engle and Patton 2001 published paper,0.017442060514479,0.015042060514479,False
+4,GJR_variance_form.robust_standard_errors,alpha[1],0.007,4,243,Engle and Patton 2001 published paper,0.007547593963959783,0.0005475939639597825,False
+4,GJR_variance_form.robust_standard_errors,gamma[1],0.0083,4,243,Engle and Patton 2001 published paper,0.05016594537053825,0.04186594537053825,False
+4,GJR_variance_form.robust_standard_errors,beta[1],0.0073,4,243,Engle and Patton 2001 published paper,0.0457080075477317,0.0384080075477317,False

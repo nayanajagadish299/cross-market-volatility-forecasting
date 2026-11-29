@@ -1,0 +1,27 @@
+project:
+  title: 'From Volatility Asymmetry to Forecast Accuracy'
+  status: 'Retrospective exploratory extension after prior SPY/EEM results were examined'
+data:
+  tickers: [SPY, EEM]
+  start: '2010-01-01'
+  end_exclusive: '2026-01-01'
+  author_url: 'https://public.econ.duke.edu/~ap172/dowjones.txt'
+splits:
+  train_end: '2018-12-31'
+  validation_start: '2019-01-01'
+  validation_end: '2021-12-31'
+  test_start: '2022-01-01'
+  test_end: '2025-12-31'
+models:
+  ewma_lambda: 0.94
+  initialization: 60
+  refit_every: 21
+  min_training: 500
+  rolling_window: 1260
+  floor: 1.0e-10
+bootstrap:
+  primary_block: 20
+  block_lengths: [20, 10, 40]
+  replications: 9999
+  confidence: 0.95
+  seed: 20271101

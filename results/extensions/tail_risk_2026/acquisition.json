@@ -1,0 +1,39 @@
+{
+  "status": "passed",
+  "as_of_inclusive": "2026-11-22",
+  "started_at_utc": "2026-11-22T14:23:04.281163+00:00",
+  "scope": "Separate retrospective 2026 vintage; all comparisons exploratory",
+  "synthetic_fallback": false,
+  "latest_actual_session": "2026-11-20",
+  "first_actual_session": "2026-01-02",
+  "paired_2026_sessions": 224,
+  "validation": {
+    "status": "passed",
+    "price_rows": 4248,
+    "return_rows": 4247,
+    "first": "2010-01-04",
+    "last": "2026-11-20",
+    "max_calendar_gap_days": 5,
+    "author_price_rows": 3131,
+    "author_return_rows": 3130,
+    "author_zero_returns": 109,
+    "source_label": "Real provider observations; no synthetic substitution",
+    "calendar_limit": "Matching observed sessions cannot detect simultaneous provider omissions",
+    "files": {
+      "data/raw/dowjones.txt": "6432f45faa73c90da05487e13f377c94d46832ed13497839c27ef972022fd4c5",
+      "data/raw/author_provenance.json": "6d27dee075ecfa82124a05430f8b831f43fddf2ed2b68efb4449307d68b92b0e",
+      "data/raw/provenance.json": "5edc12738fe0d24feb6d7438b61c298453d83b5c045482731a8a43f460d1d2f7",
+      "data/raw/SPY.csv": "bdbb0b4b0e077b206ab539ce01fff5cfdf0e75d22291f60e1a13d7b66e151701",
+      "data/raw/EEM.csv": "e94c86bcae1ed82f7adf5a2b2267d8b2fb9a0074c8bb5b84f416ca7cad494939",
+      "data/processed/prices.csv": "971578ba71a41ec86b8dfd65ff754529271c4d734a730844281d37650bfe9e54",
+      "data/processed/returns.csv": "b1879fc5e77eb47d0c2bb55242147c2d21db9959ad9902fb862b922b6a5e427c",
+      "data/processed/author_returns.csv": "4ae3741dadfe969cd5ea7d773ca38751bae784f9f65dd8c6e38d588d0eaa947e"
+    }
+  },
+  "prior_vintage_comparison": {
+    "matched_prior_sessions": 4023,
+    "return_cells_changed_above_1e_8": 7219,
+    "max_absolute_return_revision_pct_points": 0.000145204344860983
+  },
+  "finished_at_utc": "2026-11-22T14:23:45.392762+00:00"
+}

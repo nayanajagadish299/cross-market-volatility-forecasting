@@ -1,0 +1,32 @@
+{
+  "status": "passed",
+  "html_documents_checked": 27,
+  "local_links_and_assets_checked": 1406,
+  "markdown_links_checked": 100,
+  "duplicate_ids": 0,
+  "broken_links": 0,
+  "tutorial_python_files": 0,
+  "tutorial_lessons": 25,
+  "protected_original_files": 90,
+  "all_fixed_primary_effect_intervals_include_zero": true,
+  "2026_only_exploratory": true,
+  "backup_zip_integrity": "passed",
+  "report_v3_sha256": "c58807bdaecdadedc23a3e0b5d190bec918694965afe82f978ff088be9db5b45",
+  "browser_visual_review": {
+    "status": "passed",
+    "browser": "Hidden headless Microsoft Edge",
+    "pages": [
+      "tutorial index in light mode",
+      "updated conclusion in dark mode",
+      "consolidated research report"
+    ],
+    "review": "Screenshots opened and visually inspected by coding agent",
+    "private_screenshot_sha256": {
+      "index-approved.png": "2430474c1bb8f05ab8bc949a9f85f08863bea6ac63dba0f68018ca65f835526d",
+      "conclusion-dark.png": "72b75644f479bdb126b192d1414a4c6b0022e022575734e3fe1a0e0862c2fb0f",
+      "report-v3.png": "4498d930417bb81c397ae721dbd22d335b290a8bb266789ad0e349123b682879"
+    },
+    "risk_path_figure": "Visually inspected; date labels adjusted for readability"
+  },
+  "explicit_new_vintage_local_run": "passed; outputs remain private"
+}

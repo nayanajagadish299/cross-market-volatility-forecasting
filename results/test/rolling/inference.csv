@@ -1,0 +1,10 @@
+estimand,estimate,ci_low,ci_high,p_value,n,block_length,replications,confidence,seed,reject_zero_by_ci,method,supporting_holm_p
+SPY,-0.0323500949941102,-0.0588002022589125,-0.00675874577728015,0.014,1003,20,9999,0.95,20271101,True,paired circular moving blocks; basic CI; centered equal-tail null,0.028
+EEM,-0.0229123967054965,-0.0475972718676914,0.00369387031660725,0.0912,1003,20,9999,0.95,20271101,False,paired circular moving blocks; basic CI; centered equal-tail null,0.0912
+contrast,0.00943769828861367,-0.0187826903391345,0.0384942780098825,0.5072,1003,20,9999,0.95,20271101,False,paired circular moving blocks; basic CI; centered equal-tail null,
+SPY,-0.0323500949941102,-0.0566505484958134,-0.00735598343283142,0.0114,1003,10,9999,0.95,20271101,True,paired circular moving blocks; basic CI; centered equal-tail null,0.0228
+EEM,-0.0229123967054965,-0.0455256505538502,0.00148128442950012,0.0682,1003,10,9999,0.95,20271101,False,paired circular moving blocks; basic CI; centered equal-tail null,0.0682
+contrast,0.00943769828861367,-0.0171766276715812,0.0352215964255779,0.4764,1003,10,9999,0.95,20271101,False,paired circular moving blocks; basic CI; centered equal-tail null,
+SPY,-0.0323500949941102,-0.059893633736231,-0.00449438239119358,0.0254,1003,40,9999,0.95,20271101,True,paired circular moving blocks; basic CI; centered equal-tail null,0.0508
+EEM,-0.0229123967054965,-0.0497626457245011,0.00521191516501714,0.1102,1003,40,9999,0.95,20271101,False,paired circular moving blocks; basic CI; centered equal-tail null,0.1102
+contrast,0.00943769828861367,-0.0210175653895582,0.0412520720490473,0.55,1003,40,9999,0.95,20271101,False,paired circular moving blocks; basic CI; centered equal-tail null,

@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "dates_per_etf": 224,
+  "risk_forecast_rows": 5376,
+  "successful_refits": 88,
+  "refits_with_warnings": 0,
+  "variance_floor_activations": 0,
+  "undefined_fz0": 0,
+  "checks": [
+    "saved targets and prior dates",
+    "complete paired models",
+    "independent return-sign quantile score",
+    "arch quantiles and partial moments; quadrature for nu>150",
+    "empirical quantile integration",
+    "return-sign FZ0",
+    "training lengths and refit parameters",
+    "daily variance recursion",
+    "coverage and summary read-back"
+  ]
+}

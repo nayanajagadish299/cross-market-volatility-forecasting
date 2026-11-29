@@ -1,0 +1,92 @@
+{
+  "status": "audit_completed_partial_numerical_replication",
+  "return_rows": 3130,
+  "moments": {
+    "mean": 0.05503728861369084,
+    "variance_ddof0": 0.8250714483202871,
+    "variance_ddof1": 0.8253351336665065,
+    "skewness_biased": -0.5266242064277412,
+    "pearson_kurtosis_biased": 9.04737896574851
+  },
+  "fits": {
+    "GARCH": {
+      "parameters": {
+        "mu": 0.05953698939545398,
+        "omega": 0.00721237123043315,
+        "alpha[1]": 0.03724582376230097,
+        "beta[1]": 0.9544163898816339
+      },
+      "robust_standard_errors": {
+        "mu": 0.014842334145215151,
+        "omega": 0.004693986255756128,
+        "alpha[1]": 0.014841922571471542,
+        "beta[1]": 0.019205353010519993
+      },
+      "independent_standard_errors": {
+        "mu": 0.014840622316198874,
+        "omega": 0.004696477379679457,
+        "alpha[1]": 0.014849361414361866,
+        "beta[1]": 0.01921695241348685
+      },
+      "max_relative_se_difference": 0.0006039671835504912,
+      "hessian_condition_number": 699.7458872424511,
+      "filter_max_absolute_error": 4.440892098500626e-16,
+      "log_likelihood": -3920.297891775496,
+      "backcast": 0.8702081429687335,
+      "selected_start": "published_reference_start",
+      "warnings": [],
+      "persistence": 0.9916622136439349,
+      "variance_shock_half_life": 82.78618114502095,
+      "long_run_variance": 0.8650223119697378,
+      "ljung_box_squared_Q20": 9.407017891595107,
+      "ljung_box_squared_p20_df0": 0.9776955516827747,
+      "gamma_robust_normal_p": null
+    },
+    "GJR_variance_form": {
+      "parameters": {
+        "mu": 0.05090968915585127,
+        "omega": 0.016826987041176505,
+        "alpha[1]": 0.014810566374432451,
+        "gamma[1]": 0.06127570239484621,
+        "beta[1]": 0.9325817147159935
+      },
+      "robust_standard_errors": {
+        "mu": 0.01384325623794733,
+        "omega": 0.017442060514479,
+        "alpha[1]": 0.007547593963959783,
+        "gamma[1]": 0.05016594537053825,
+        "beta[1]": 0.0457080075477317
+      },
+      "independent_standard_errors": {
+        "mu": 0.01384102205415451,
+        "omega": 0.017447342917510385,
+        "alpha[1]": 0.007546718475149756,
+        "gamma[1]": 0.05017741239256737,
+        "beta[1]": 0.045724184102211074
+      },
+      "max_relative_se_difference": 0.00035391073352908364,
+      "hessian_condition_number": 849.6946190125027,
+      "filter_max_absolute_error": 1.7763568394002505e-15,
+      "log_likelihood": -3907.74514433641,
+      "backcast": 0.8702081429687335,
+      "selected_start": "published_reference_start",
+      "warnings": [],
+      "persistence": 0.9780301322878491,
+      "variance_shock_half_life": 31.202045574903444,
+      "long_run_variance": 0.7659120783813351,
+      "ljung_box_squared_Q20": 6.157038233592922,
+      "ljung_box_squared_p20_df0": 0.9986681563766653,
+      "gamma_robust_normal_p": 0.22191185068352692
+    }
+  },
+  "audit_fits": 16,
+  "audit_failures": 0,
+  "printed_values_matched": 4,
+  "printed_values_compared": 22,
+  "bic_grid_successes": 10,
+  "bic_grid_failures": 0,
+  "best_bic_p": 1,
+  "best_bic_q": 1,
+  "selection_rule": "tight-tolerance package backcast; highest likelihood of two deterministic starts; no coefficient-distance selection",
+  "resolution": "Independent variance filter and sandwich covariance agree with arch. Alternative initialization and starts do not fully recover the printed estimates. Original presample/software details remain unresolved; exact parameter and significance replication is not claimed."
+}

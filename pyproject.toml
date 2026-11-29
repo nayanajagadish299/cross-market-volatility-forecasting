@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=75,<81"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cross-market-volatility-forecasting"
+version = "0.2.0"
+description = "Engle-Patton replication audit and paired GJR/GARCH forecast comparison"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "numpy>=2.1,<3", "pandas>=2.2,<3", "scipy>=1.14,<2",
+  "statsmodels>=0.14.4,<0.15", "arch>=7.2,<9", "yfinance>=0.2.65,<2",
+  "matplotlib>=3.9,<4", "PyYAML>=6.0.2,<7"
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.3,<10"]
+
+[project.scripts]
+volatility-project = "volatility_research.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-ra"

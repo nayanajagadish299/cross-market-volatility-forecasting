@@ -1,0 +1,27 @@
+{
+  "action": "prepare",
+  "command": [
+    "C:\\Users\\AA48374\\Downloads\\personal\\stocks\\Cross-Market Volatility Forecasting\\src\\volatility_research\\cli.py",
+    "prepare"
+  ],
+  "started_at_utc": "2026-11-19T15:08:51.965968+00:00",
+  "status": "passed",
+  "python": "3.12.10",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "source_sha256": "0950a4a89caa53fb84c855644d4826cd46893556a1d97268bdc5cd05b20be14a",
+  "config_sha256": "c8f238a813eae82bda1270017dec5ecbff5c952b42bc9bab0608d7cf11dabe15",
+  "completed_stages": [
+    "prepare"
+  ],
+  "versions": {
+    "numpy": "2.5.5",
+    "pandas": "2.3.3",
+    "scipy": "1.18.1",
+    "arch": "8.0.0",
+    "statsmodels": "0.14.6",
+    "matplotlib": "3.11.2",
+    "yfinance": "1.8.0",
+    "PyYAML": "6.0.3"
+  },
+  "finished_at_utc": "2026-11-19T15:08:53.160159+00:00"
+}

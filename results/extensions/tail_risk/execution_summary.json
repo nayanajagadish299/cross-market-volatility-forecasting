@@ -1,0 +1,67 @@
+{
+  "status": "passed",
+  "date": "2026-11-22",
+  "timezone": "Asia/Calcutta",
+  "python_executable_local": "../.tools/python/python.exe",
+  "os": "Windows-11-10.0.26200-SP0",
+  "commands": [
+    {
+      "stage": "Baseline tests",
+      "command": "python -m pytest -q -p no:cacheprovider --basetemp .test-tail-baseline --junitxml .study-runs/tail-baseline-tests.xml",
+      "exit_code": 0,
+      "observed": "41 passed; exact XML retained privately"
+    },
+    {
+      "stage": "Baseline isolated real replay",
+      "command": "python scripts/run_new_study.py --use-cache --output .study-runs/tail-risk-baseline-20261122",
+      "exit_code": 0,
+      "observed": "All stages and saved-artifact audit passed"
+    },
+    {
+      "stage": "Focused extension tests",
+      "command": "python -m pytest tests/test_tail_risk.py -q -p no:cacheprovider --basetemp .test-tail-audit --junitxml .study-runs/tail-focused-tests.xml",
+      "exit_code": 0,
+      "observed": "19 passed"
+    },
+    {
+      "stage": "Combined tests",
+      "command": "python -m pytest -q -p no:cacheprovider --basetemp .test-tail-final --junitxml .study-runs/tail-extension-tests.xml",
+      "exit_code": 0,
+      "observed": "60 passed; published XML"
+    },
+    {
+      "stage": "Core real extension",
+      "command": "python scripts/run_tail_risk_extension.py --output .study-runs/tail-risk-main-20261122-v2",
+      "exit_code": 0,
+      "observed": "Both windows and audits passed"
+    },
+    {
+      "stage": "Separate 2026 check",
+      "command": "python scripts/run_2026_risk_check.py --output .study-runs/tail-risk-2026-20261122",
+      "exit_code": 0,
+      "observed": "Acquisition, both windows and audits passed"
+    },
+    {
+      "stage": "Explicit new-vintage run",
+      "command": "python scripts/run_tail_risk_extension.py --data-root .study-runs/tail-risk-2026-20261122 --new-vintage --output .study-runs/tail-risk-new-vintage-verification",
+      "exit_code": 0,
+      "observed": "2022\u20132025 targets scored on refreshed extract; private outputs only"
+    },
+    {
+      "stage": "Report build",
+      "command": "python scripts/build_extension_report.py --run .study-runs/tail-risk-main-20261122-v2",
+      "exit_code": 0,
+      "observed": "Version 3, numerical brief, tables and three figures"
+    },
+    {
+      "stage": "Tutorial build",
+      "command": "python scripts/tutorial_builder/build.py",
+      "exit_code": 0,
+      "observed": "Index, 25 lessons and 121 knowledge checks"
+    }
+  ],
+  "early_attempts": "Initial index-name/audit-oracle test failures and launcher cache-directory issue were corrected before final empirical scoring. Browser default attempts hit Windows restrictions; hidden elevated Edge rendered the inspected tutorial pages.",
+  "baseline_source_before_after": "ac744c60363fdbd49aa26bba4c542708f29b6564793264c8fe828b0b81cdaf46",
+  "protected_original_files": 90,
+  "new_vintage_run_manifest_sha256": "94a934554e68f2e89c150cb40827aca8b7ac6534ef65e722acf26d55c1ddad22"
+}

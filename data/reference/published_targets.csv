@@ -1,0 +1,23 @@
+table,section,key,published_value,decimals,printed_page,source
+1,moments,mean,0.0550,4,241,Engle and Patton 2001 published paper
+1,moments,variance_ddof1,0.8254,4,241,Paper variance convention must be reconciled; ddof1 is the current check
+1,moments,skewness_biased,-0.5266,4,241,Engle and Patton 2001 published paper
+1,moments,pearson_kurtosis_biased,9.0474,4,241,Engle and Patton 2001 published paper
+2,GARCH.parameters,mu,0.0603,4,242,Engle and Patton 2001 published paper
+2,GARCH.parameters,omega,0.0082,4,242,Engle and Patton 2001 published paper
+2,GARCH.parameters,alpha[1],0.0399,4,242,Engle and Patton 2001 published paper
+2,GARCH.parameters,beta[1],0.9505,4,242,Engle and Patton 2001 published paper
+2,GARCH.robust_standard_errors,mu,0.0143,4,242,Engle and Patton 2001 published paper
+2,GARCH.robust_standard_errors,omega,0.0025,4,242,Engle and Patton 2001 published paper
+2,GARCH.robust_standard_errors,alpha[1],0.0104,4,242,Engle and Patton 2001 published paper
+2,GARCH.robust_standard_errors,beta[1],0.0105,4,242,Engle and Patton 2001 published paper
+4,GJR_variance_form.parameters,mu,0.0509,4,243,Engle and Patton 2001 published paper
+4,GJR_variance_form.parameters,omega,0.0184,4,243,Engle and Patton 2001 published paper
+4,GJR_variance_form.parameters,alpha[1],0.0151,4,243,Engle and Patton 2001 published paper
+4,GJR_variance_form.parameters,gamma[1],0.0654,4,243,Engle and Patton 2001 published paper
+4,GJR_variance_form.parameters,beta[1],0.9282,4,243,Engle and Patton 2001 published paper
+4,GJR_variance_form.robust_standard_errors,mu,0.0151,4,243,Engle and Patton 2001 published paper
+4,GJR_variance_form.robust_standard_errors,omega,0.0024,4,243,Engle and Patton 2001 published paper
+4,GJR_variance_form.robust_standard_errors,alpha[1],0.0070,4,243,Engle and Patton 2001 published paper
+4,GJR_variance_form.robust_standard_errors,gamma[1],0.0083,4,243,Engle and Patton 2001 published paper
+4,GJR_variance_form.robust_standard_errors,beta[1],0.0073,4,243,Engle and Patton 2001 published paper

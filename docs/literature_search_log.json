@@ -1,0 +1,65 @@
+{
+  "review_date_local": "2026-11-19",
+  "timezone": "Asia/Calcutta",
+  "review_kind": "Bounded scoping review of surveys plus targeted original-paper and replication-resource screening",
+  "claim_boundary": "Not an exhaustive census of all publications and not a PRISMA-compliant database systematic review. No Scopus or Web of Science subscription search was executed. Survey authors' corpus sizes are not counts of papers independently read here.",
+  "matrix_counts": {
+    "surveys": 6,
+    "original_papers": 13,
+    "total_unique_records": 19
+  },
+  "sources": [
+    "Publisher pages and original PDFs",
+    "Author and university-hosted research pages",
+    "Official author replication repositories",
+    "Public original datasets",
+    "Web searches with backward and forward reference following"
+  ],
+  "search_queries_used": [
+    "Poon Granger 2003 forecasting volatility financial markets review pdf author",
+    "Andersen Bollerslev Christoffersen Diebold volatility forecasting 2006 handbook pdf",
+    "2024 2025 systematic literature review volatility forecasting GARCH realized volatility replication survey",
+    "Corsi 2009 simple approximate long memory realized volatility original data replication author",
+    "Liu Patton Sheppard 2015 Does anything beat 5 minute RV data code author",
+    "Engle Ng 1993 Measuring testing impact news volatility data replication author",
+    "Hansen Lunde 2005 jae archive hansen-lunde data zip",
+    "A Simple Approximate Long-Memory Model Corsi pdf",
+    "Forecasting realized volatility: Does anything beat linear models data code",
+    "Answering the Skeptics Andersen Bollerslev pdf",
+    "Autoregressive Conditional Heteroscedasticity with Estimates Engle 1982",
+    "Prediction of realized volatility and implied volatility indices review 2024 conclusions",
+    "ARCH modeling in finance Chou Kroner"
+  ],
+  "scope": {
+    "research_object": "Equity-return variance modeling and forecasting; broader surveys used for context",
+    "practical_constraints": "Windows Python 3.12; laptop; public downloadable data; no paid intraday feed or GPU assumed",
+    "candidate_requirements": [
+      "Identifiable empirical targets",
+      "Accessible original paper",
+      "Preferably original public data",
+      "Statistically clear evaluation",
+      "Manageable code and computing requirements",
+      "A small defensible extension"
+    ],
+    "not_core": [
+      "Option calibration",
+      "Trading strategies",
+      "Large neural networks",
+      "Hundreds of model variants",
+      "Full multivariate spillover systems",
+      "Licensed high-frequency data pipelines"
+    ]
+  },
+  "deduplication": "Working and published versions counted once per paper. A related translated ARCH review was not counted as an additional review.",
+  "access_limits": [
+    "Some publisher requests returned 403 or redirects. Accessible original-paper copies were used where available.",
+    "Poon–Granger university PDF was scanned; selected sections of a searchable copy of the published paper were read.",
+    "Gunnarsson et al. full PDF not verified; review entry is explicitly abstract-level screening.",
+    "Hansen–Lunde original archive returned 502; neither complete source-data recovery nor re-estimation of 330 models is claimed.",
+    "Corsi full-text and original data availability not verified.",
+    "HARd-to-Beat code was inspected through its author's README; original data are explicitly proprietary.",
+    "The original linked paper was retrieved from the publisher after the library URL presented a browser-verification page."
+  ],
+  "completed_feasibility_check": "Original feasibility evidence is preserved in archive/previous-project.zip under research/. It informed selection and is superseded by the completed bounded audit.",
+  "execution_followup": "Targeted Tables 1, 2 and 4 audit completed: sixteen convention fits, independent likelihood/score/covariance checks, ten BIC candidates and explicit published comparisons. Exact numerical replication remains partial. See results/replication/ and docs/REPLICATION_NOTES.md. The expanding/rolling ETF extension and artifact audit also completed; see report/research_report.html."
+}

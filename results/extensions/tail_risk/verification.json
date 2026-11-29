@@ -1,0 +1,117 @@
+{
+  "status": "passed",
+  "original_files_verified": 90,
+  "original_replay_audit": {
+    "status": "passed",
+    "checked_at_utc": "2026-11-22T14:01:37.002106+00:00",
+    "specifications": {
+      "expanding": {
+        "dates_per_etf": 1003,
+        "forecast_rows": 6018,
+        "successful_refits": 192,
+        "refits_with_warnings": 0,
+        "floor_activations": 0
+      },
+      "rolling": {
+        "dates_per_etf": 1003,
+        "forecast_rows": 6018,
+        "successful_refits": 192,
+        "refits_with_warnings": 0,
+        "floor_activations": 0
+      }
+    },
+    "figures": 9,
+    "report_words": 2698,
+    "checks": [
+      "frozen source/config/data/reference",
+      "file fingerprints",
+      "complete dates",
+      "actual targets",
+      "prior information dates",
+      "variance positivity",
+      "between-fit sign/state recursion",
+      "rolling/expanding training lengths",
+      "QLIKE/RMSE recalculation",
+      "paired differences",
+      "point estimates",
+      "unchanged EWMA robustness path",
+      "report completeness"
+    ]
+  },
+  "tests": {
+    "name": "pytest",
+    "errors": "0",
+    "failures": "0",
+    "skipped": "0",
+    "tests": "60",
+    "time": "17.120",
+    "timestamp": "2026-11-22T19:53:24.057519+05:30",
+    "hostname": "01-IGSB41FE"
+  },
+  "core_audits": {
+    "expanding": {
+      "status": "passed",
+      "dates_per_etf": 1003,
+      "risk_forecast_rows": 24072,
+      "successful_refits": 384,
+      "refits_with_warnings": 0,
+      "variance_floor_activations": 0,
+      "undefined_fz0": 0,
+      "checks": [
+        "saved targets and prior dates",
+        "complete paired models",
+        "independent return-sign quantile score",
+        "arch quantiles and partial moments; quadrature for nu>150",
+        "empirical quantile integration",
+        "return-sign FZ0",
+        "training lengths and refit parameters",
+        "daily variance recursion",
+        "coverage and summary read-back"
+      ],
+      "original_gaussian_forecast_rows_matched": 6018
+    },
+    "rolling": {
+      "status": "passed",
+      "dates_per_etf": 1003,
+      "risk_forecast_rows": 24072,
+      "successful_refits": 384,
+      "refits_with_warnings": 0,
+      "variance_floor_activations": 0,
+      "undefined_fz0": 0,
+      "checks": [
+        "saved targets and prior dates",
+        "complete paired models",
+        "independent return-sign quantile score",
+        "arch quantiles and partial moments; quadrature for nu>150",
+        "empirical quantile integration",
+        "return-sign FZ0",
+        "training lengths and refit parameters",
+        "daily variance recursion",
+        "coverage and summary read-back"
+      ],
+      "original_gaussian_forecast_rows_matched": 6018
+    }
+  },
+  "fit_summaries": {
+    "expanding": {
+      "fits": 384,
+      "student_fits": 192,
+      "nu_min": 5.3640305924362055,
+      "nu_max": 11.040520000898072,
+      "warnings": 0,
+      "failed_fits": 0
+    },
+    "rolling": {
+      "fits": 384,
+      "student_fits": 192,
+      "nu_min": 4.954613758506642,
+      "nu_max": 12.260788470752843,
+      "warnings": 0,
+      "failed_fits": 0
+    }
+  },
+  "source_sha256": "b7841b75b59f97a43f3b5f1b42b95ce6de722f4c941cd051110eea56efbb7f9b",
+  "report_builder_sha256": "6c2fcf2d155f035c8c7ecea056ae045f014a4bb3dbc17d7e6bc1b1520b45733a",
+  "report_sha256": "c58807bdaecdadedc23a3e0b5d190bec918694965afe82f978ff088be9db5b45",
+  "2026_status": "passed"
+}

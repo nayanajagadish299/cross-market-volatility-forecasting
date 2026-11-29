@@ -1,0 +1,78 @@
+{
+  "status": "passed",
+  "started_at_utc": "2026-11-22T14:23:17.387680+00:00",
+  "python": "3.12.10",
+  "versions": {
+    "arch": "8.0.0",
+    "numpy": "2.5.5",
+    "pandas": "2.3.3",
+    "scipy": "1.18.1",
+    "statsmodels": "0.14.6"
+  },
+  "baseline_source_sha256": "ac744c60363fdbd49aa26bba4c542708f29b6564793264c8fe828b0b81cdaf46",
+  "extension_source_sha256": "b7841b75b59f97a43f3b5f1b42b95ce6de722f4c941cd051110eea56efbb7f9b",
+  "configuration_sha256": "ea3441c99543dd35a219041159daeeb2d58e0fdbdbeeece7c1036fd2215c1206",
+  "data_files": {
+    "data/raw/dowjones.txt": "6432f45faa73c90da05487e13f377c94d46832ed13497839c27ef972022fd4c5",
+    "data/raw/author_provenance.json": "6d27dee075ecfa82124a05430f8b831f43fddf2ed2b68efb4449307d68b92b0e",
+    "data/raw/provenance.json": "5edc12738fe0d24feb6d7438b61c298453d83b5c045482731a8a43f460d1d2f7",
+    "data/raw/SPY.csv": "bdbb0b4b0e077b206ab539ce01fff5cfdf0e75d22291f60e1a13d7b66e151701",
+    "data/raw/EEM.csv": "e94c86bcae1ed82f7adf5a2b2267d8b2fb9a0074c8bb5b84f416ca7cad494939",
+    "data/processed/prices.csv": "971578ba71a41ec86b8dfd65ff754529271c4d734a730844281d37650bfe9e54",
+    "data/processed/returns.csv": "b1879fc5e77eb47d0c2bb55242147c2d21db9959ad9902fb862b922b6a5e427c",
+    "data/processed/author_returns.csv": "4ae3741dadfe969cd5ea7d773ca38751bae784f9f65dd8c6e38d588d0eaa947e"
+  },
+  "configuration": {
+    "study": "Student-t innovations and one-day downside-risk extension",
+    "design_status": "Retrospective separate provider-vintage 2026 check",
+    "start": "2026-01-01",
+    "end": "2026-11-22",
+    "models": [
+      "EWMA-N",
+      "GARCH-N",
+      "GJR-N",
+      "GARCH-t",
+      "GJR-t",
+      "HS250"
+    ],
+    "windows": {
+      "expanding": null,
+      "rolling": 1260
+    },
+    "refit_every": 21,
+    "minimum_training": 500,
+    "ewma_initialization": 60,
+    "ewma_decay": 0.94,
+    "historical_window": 250,
+    "floor": 1e-10,
+    "tail_probabilities": [
+      0.05,
+      0.01
+    ],
+    "primary": "None: every 2026 comparison is exploratory",
+    "bootstrap": {
+      "block_lengths": [
+        20,
+        10,
+        40
+      ],
+      "primary_block": 20,
+      "replications": 9999,
+      "confidence": 0.95,
+      "seed": 20261122
+    },
+    "secondary": "Within-market quantile losses, 99% quantiles, QLIKE, variance RMSE, joint FZ0 scores, rolling sensitivity; all exploratory",
+    "failure_policy": "Record the failed fit and stop the stage; no silent fallback, missing-date deletion or favorable-run selection",
+    "as_of_date": "2026-11-22",
+    "optional_2026": "Separate provider vintage only; descriptive out-of-period retrospective test if data acquisition and validation succeed",
+    "primary_enabled": false
+  },
+  "completed_windows": [
+    "expanding",
+    "rolling"
+  ],
+  "gaussian_baseline_match_requested": false,
+  "protected_baseline_files_verified": 90,
+  "finished_at_utc": "2026-11-22T14:23:45.382995+00:00",
+  "failures": []
+}

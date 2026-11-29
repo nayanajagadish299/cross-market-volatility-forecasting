@@ -1,0 +1,28 @@
+.venv/
+.runtime/
+.tools/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+.cache/
+.test-tmp/
+.test-run/
+.test-*/
+pytest-cache-files-*/
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+# Personal learning materials and local history.
+/tutorial/
+/scripts/tutorial_builder/
+/archive/
+/.study-runs/
+
+# Large observation-level outputs; regenerate from the private cache.
+results/**/forecasts.csv
+results/**/daily_losses.csv
+results/**/paired_differences.csv
+results/replication/filtered_variances.csv
+results/**/risk_predictions.csv
