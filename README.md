@@ -136,3 +136,17 @@ Daily squared returns are noisy proxies under a zero-mean approximation. Models 
 Sources include [Engle–Patton (2001)](https://doi.org/10.1088/1469-7688/1/2/305), [Bollerslev (1986)](https://public.econ.duke.edu/~boller/Published_Papers/joe_86.pdf), [Hansen–Lunde (2005)](https://doi.org/10.1002/jae.800), [Patton (2011)](https://public.econ.duke.edu/~ap172/Patton_vol_proxies_JoE_2011.pdf) and [Künsch (1989)](https://doi.org/10.1214/aos/1176347265). Production estimation uses `arch`; core calculations receive independent numerical checks.
 
 Coding-agent assistance was used for implementation, execution and writing. Applicant review and personal contributions must be documented honestly. No GitHub publication or independent applicant authorship is asserted automatically.
+
+## Reproducibility verification
+
+The research was successfully executed on a second laptop
+and subsequently reproduced from a clean GitHub clone.
+
+All 60 automated tests and all research pipeline audits
+passed. Fresh-data execution generated 70,932 forecast
+records and completed 1,328 model refits.
+
+See [Reproduction evidence](docs/SECOND_MACHINE_REPRODUCTION.md)
+for the environment, verification results and numerical
+reproducibility limitations.
+

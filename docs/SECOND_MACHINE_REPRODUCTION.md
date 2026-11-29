@@ -55,3 +55,32 @@ Strict cross-machine numerical equality was not established.
 Clean GitHub clone reproduction remains a separate check.
 Original release evidence and reproduction evidence are
 preserved separately.
+
+## Clean GitHub clone reproduction
+
+Date: 29 November 2026
+Verified commit: 9a8db2e
+
+The repository was cloned into a separate directory,
+without the original virtual environment, raw data,
+processed data or private execution history.
+
+- Fresh Python environment installed successfully.
+- All 60 automated tests passed in 20.64 seconds.
+- All seven baseline research stages passed.
+- 12,036 volatility forecasts generated.
+- 48,144 historical tail-risk forecasts generated.
+- 10,752 additional 2026 risk forecasts generated.
+- 1,328 successful model refits across the three studies.
+- Zero model warnings or variance-floor activations.
+- All statistical and execution audits passed.
+- Real provider data acquired without synthetic substitution.
+- 67 available protected baseline files verified.
+- All 90 protected files had previously been verified
+  using the complete original local research copy.
+
+Fresh-provider execution is not a claim of exact numerical
+equality with the original frozen data vintage.
+
+Clean-clone reproduction: PASSED.
+
