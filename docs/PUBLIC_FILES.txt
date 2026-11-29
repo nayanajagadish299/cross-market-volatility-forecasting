@@ -143,4 +143,4 @@ tests/test_new_study.py
 tests/test_reporting.py
 tests/test_statistics.py
 tests/test_tail_risk.py
-docs/SECOND_MACHINE_REPRODUCTION.md
+docs/REPRODUCIBILITY_VALIDATION.md

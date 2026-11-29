@@ -37,7 +37,7 @@ Verified locally on 19 November 2026: **37 tests passed**, the documented `all` 
 Both intervals include zero. Exact numerical replication of all selected paper estimates remains partial. See [verification](docs/VERIFICATION.md) and [execution log](docs/EXECUTION_LOG.md).
 <!-- VERIFIED_STATUS_END -->
 
-Release-workflow checks on 20 November 2026: **41 tests passed**, and the isolated full pipeline plus audit passed using the original real-data cache. Published performance and inference were reproduced within numerical tolerance. See [release verification](results/release_readiness.json). Fresh installation and provider downloads on another machine remain unverified.
+Release-workflow checks on 20 November 2026: **41 tests passed**, and the isolated full pipeline plus audit passed using the original real-data cache. Published performance and inference were reproduced within numerical tolerance. See [release verification](results/release_readiness.json). Fresh-environment installation and provider downloads were subsequently validated on 29 November 2026.
 
 ## Install and run
 
@@ -137,16 +137,18 @@ Sources include [Engle–Patton (2001)](https://doi.org/10.1088/1469-7688/1/2/30
 
 Coding-agent assistance was used for implementation, execution and writing. Applicant review and personal contributions must be documented honestly. No GitHub publication or independent applicant authorship is asserted automatically.
 
-## Reproducibility verification
+## Reproducibility and validation
 
-The research was successfully executed on a second laptop
-and subsequently reproduced from a clean GitHub clone.
+The research framework was successfully validated
+in fresh Python environments using real financial
+market observations.
 
-All 60 automated tests and all research pipeline audits
-passed. Fresh-data execution generated 70,932 forecast
-records and completed 1,328 model refits.
+- 60 passing automated tests.
+- 70,932 volatility and tail-risk forecast records.
+- 1,328 successful model refits.
+- All statistical and execution audits passed.
+- No synthetic data substitution.
 
-See [Reproduction evidence](docs/SECOND_MACHINE_REPRODUCTION.md)
-for the environment, verification results and numerical
+See the [technical validation report](docs/REPRODUCIBILITY_VALIDATION.md)
+for detailed verification evidence and numerical
 reproducibility limitations.
-
